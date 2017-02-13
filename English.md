@@ -1,4 +1,4 @@
-DS18B20 Arduino Tutorial
+# DS18B20 Arduino Tutorial
 
 The DS18B20 is a cheap temperatur sensor. As the DS18B20 uses an OneWire Protocol you'll have to install the following libraries (they can be found in the library manager):
  * OneWire Library
