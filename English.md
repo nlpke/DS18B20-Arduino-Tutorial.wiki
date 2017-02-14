@@ -24,6 +24,9 @@ You'll need:
 Use the Arduino IDE to the sketch which suits your needs best. Don't forget to install the two libraries mentioned above.
 
 ## 2. Wiring the sensor up
+
+![DS18B20 Wiring](https://raw.githubusercontent.com/nlpke/DS18B20-Arduino-Tutorial/master/DS18B20.PNG)
+
 First, disconnect the Arduino from USB or any different energy source.
 
 Your sensor should have three cables:
